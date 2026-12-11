@@ -82,6 +82,8 @@ Escríbelo en `BRIEF.md` del vídeo (8–12 líneas).
 3. **El momento estrella**: UN plano que se recuerde (la pila de pantallas que se abre en profundidad, el logo que
    brota del foco de luz). El resto, contenido y limpio.
 4. **Gancho** (si es para redes): imagen + texto + sonido desde el fotograma 0; la promesa o la pregunta antes de 1,5 s.
+   Si está instalado el plugin de vídeo para redes (`ecv-redes`, skill `video-redes`), cárgalo antes de animar: el
+   gancho y la estructura se deciden ahí y el motion los cumple.
 5. **Dirección de partida** en [references/direcciones.md](references/direcciones.md) (o una mezcla con `mezclar()` y el
    color de la marca). Apunta la decisión y el porqué en `BRIEF.md`.
 

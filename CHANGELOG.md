@@ -4,6 +4,13 @@ Formato [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/), versiones [
 
 ## [Sin publicar]
 
+## [1.1.0] - 2026-12-11
+### Cambiado
+- `ecv` (paso 1) y `motion-graphics` (gancho): si la pieza es para redes y está instalado el plugin de vídeo para
+  redes (`ecv-redes`, skill `video-redes`), se carga primero para decidir el gancho y la estructura; ECV sigue desde
+  ahí con el motion, el montaje y el render. Para todo lo demás (tutoriales, cursos, promos, explicativos) ECV
+  funciona igual que en la 1.0.0.
+
 ## [1.0.0] - 2026-12-11
 Primera versión de **ECV - Everything for Claude Videos**. Sustituye al marketplace `motion-graphics-skills` (3.3.0),
 que solo cubría el motion graphics.

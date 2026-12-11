@@ -2,7 +2,7 @@
 name: ecv
 description: "Maestra de ECV (Everything for Claude Videos): dirige un VÍDEO ENTERO de principio a fin (pedido, plan, técnicas, construcción, verificación, entrega) y reparte el trabajo entre las demás skills del plugin: montaje, motion graphics por código, voz y audio, subtítulos, timing con la voz, clips con IA, clonar el estilo de una referencia, render y entrega, y revisión con Gemini. Úsala con «ECV» o /ecv, «hazme un vídeo…», «monta este vídeo», «una promo de…», «un reel de…», «ponle voz y subtítulos», «make a video», «edit this video». NO para una sola técnica suelta (solo subtítulos, solo la mezcla, solo un plano de motion): carga directamente la skill de esa técnica."
 license: MIT
-version: 1.0.0
+version: 1.1.0
 ---
 
 # ECV (Everything for Claude Videos): de un pedido a un vídeo terminado
@@ -70,6 +70,8 @@ Saca del pedido (y pregunta **solo** lo que falte y cambie la decisión, en una 
 3. **Material**: grabación, guion, producto (código, web, capturas, logo), música, referencia de estilo.
 4. **Gasto permitido**: ¿hay claves (Gemini, ElevenLabs, vídeo IA)? ¿Tope en dinero?
 Escríbelo en `BRIEF.md` en la carpeta del vídeo (8–12 líneas).
+Si la pieza es para redes (reel, TikTok, Short, anuncio vertical) y está instalado el plugin de vídeo para redes
+(`ecv-redes`, skill `video-redes`), cárgalo primero: decide el gancho y la estructura, y ECV sigue desde ahí.
 
 ## Paso 2 · Elegir técnicas y orden
 | Si el pedido es… | Orden típico |
