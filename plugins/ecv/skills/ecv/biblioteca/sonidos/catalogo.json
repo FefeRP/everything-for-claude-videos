@@ -1,0 +1,282 @@
+[
+ {
+  "id": "whoosh-short",
+  "fichero": "whoosh-short.wav",
+  "tipo": "transition",
+  "dur": 0.35,
+  "golpe": 0.165,
+  "origen": "sintetizado por el autor del repo de origen (dedicado CC0)",
+  "pagina": "generated with ffmpeg (anoisesrc + filters) for this library",
+  "licencia": "CC0 1.0"
+ },
+ {
+  "id": "whoosh-soft",
+  "fichero": "whoosh-soft.wav",
+  "tipo": "transition",
+  "dur": 0.7,
+  "golpe": 0.279,
+  "origen": "sintetizado por el autor del repo de origen (dedicado CC0)",
+  "pagina": "generated with ffmpeg (anoisesrc + filters) for this library",
+  "licencia": "CC0 1.0"
+ },
+ {
+  "id": "whoosh-medium-1s",
+  "fichero": "whoosh-medium-1s.wav",
+  "tipo": "transition",
+  "dur": 1,
+  "golpe": 0.54,
+  "origen": "sintetizado por el autor del repo de origen (dedicado CC0)",
+  "pagina": "generated for this library (tools/synthesize.py: numpy + ffmpeg)",
+  "licencia": "CC0 1.0"
+ },
+ {
+  "id": "whoosh-long-2s",
+  "fichero": "whoosh-long-2s.wav",
+  "tipo": "transition",
+  "dur": 2,
+  "golpe": 1.01,
+  "origen": "sintetizado por el autor del repo de origen (dedicado CC0)",
+  "pagina": "generated for this library (tools/synthesize.py: numpy + ffmpeg)",
+  "licencia": "CC0 1.0"
+ },
+ {
+  "id": "whoosh-reverse-1s",
+  "fichero": "whoosh-reverse-1s.wav",
+  "tipo": "transition",
+  "dur": 1.1,
+  "golpe": 0.869,
+  "origen": "sintetizado por el autor del repo de origen (dedicado CC0)",
+  "pagina": "generated for this library (tools/synthesize.py: numpy + ffmpeg)",
+  "licencia": "CC0 1.0"
+ },
+ {
+  "id": "send-whoosh-up",
+  "fichero": "send-whoosh-up.wav",
+  "tipo": "transition",
+  "dur": 0.45,
+  "golpe": 0.292,
+  "origen": "sintetizado por el autor del repo de origen (dedicado CC0)",
+  "pagina": "generated for this library (tools/synthesize.py: numpy + ffmpeg)",
+  "licencia": "CC0 1.0"
+ },
+ {
+  "id": "riser-short-2s",
+  "fichero": "riser-short-2s.wav",
+  "tipo": "transition",
+  "dur": 2,
+  "golpe": 1.838,
+  "origen": "sintetizado por el autor del repo de origen (dedicado CC0)",
+  "pagina": "generated for this library (tools/synthesize.py: numpy + ffmpeg)",
+  "licencia": "CC0 1.0"
+ },
+ {
+  "id": "riser-medium-4s",
+  "fichero": "riser-medium-4s.wav",
+  "tipo": "transition",
+  "dur": 4,
+  "golpe": 3.804,
+  "origen": "sintetizado por el autor del repo de origen (dedicado CC0)",
+  "pagina": "generated for this library (tools/synthesize.py: numpy + ffmpeg)",
+  "licencia": "CC0 1.0"
+ },
+ {
+  "id": "swell-soft-3s",
+  "fichero": "swell-soft-3s.wav",
+  "tipo": "transition",
+  "dur": 3.2,
+  "golpe": 2.827,
+  "origen": "sintetizado por el autor del repo de origen (dedicado CC0)",
+  "pagina": "generated for this library (tools/synthesize.py: numpy + ffmpeg)",
+  "licencia": "CC0 1.0"
+ },
+ {
+  "id": "reverse-cymbal-2s",
+  "fichero": "reverse-cymbal-2s.wav",
+  "tipo": "transition",
+  "dur": 2,
+  "golpe": 1.849,
+  "origen": "sintetizado por el autor del repo de origen (dedicado CC0)",
+  "pagina": "generated for this library (tools/synthesize.py: numpy + ffmpeg)",
+  "licencia": "CC0 1.0"
+ },
+ {
+  "id": "downlifter-2s",
+  "fichero": "downlifter-2s.wav",
+  "tipo": "transition",
+  "dur": 1.87,
+  "golpe": 0.089,
+  "origen": "sintetizado por el autor del repo de origen (dedicado CC0)",
+  "pagina": "generated for this library (tools/synthesize.py: numpy + ffmpeg)",
+  "licencia": "CC0 1.0"
+ },
+ {
+  "id": "check-mark",
+  "fichero": "check-mark.wav",
+  "tipo": "success",
+  "dur": 0.265,
+  "golpe": 0.009,
+  "origen": "sintetizado por el autor del repo de origen (dedicado CC0)",
+  "pagina": "generated for this library (tools/synthesize.py: numpy + ffmpeg)",
+  "licencia": "CC0 1.0"
+ },
+ {
+  "id": "success-chime",
+  "fichero": "success-chime.wav",
+  "tipo": "success",
+  "dur": 1.405,
+  "golpe": 0.157,
+  "origen": "sintetizado por el autor del repo de origen (dedicado CC0)",
+  "pagina": "generated for this library (tools/synthesize.py: numpy + ffmpeg)",
+  "licencia": "CC0 1.0"
+ },
+ {
+  "id": "glitch-soft-1",
+  "fichero": "glitch-soft-1.wav",
+  "tipo": "transition",
+  "dur": 0.32,
+  "golpe": 0.01,
+  "origen": "sintetizado por el autor del repo de origen (dedicado CC0)",
+  "pagina": "generated for this library (tools/synthesize.py: numpy + ffmpeg)",
+  "licencia": "CC0 1.0"
+ },
+ {
+  "id": "stinger-serious-low",
+  "fichero": "stinger-serious-low.wav",
+  "tipo": "stinger",
+  "dur": 5.208,
+  "golpe": 0.362,
+  "origen": "sintetizado por el autor del repo de origen (dedicado CC0)",
+  "pagina": "generated for this library (tools/synthesize.py: numpy + ffmpeg)",
+  "licencia": "CC0 1.0"
+ },
+ {
+  "id": "ambience-room-tone-30s",
+  "fichero": "ambience-room-tone-30s.wav",
+  "tipo": "ambience",
+  "dur": 30,
+  "golpe": 19.832,
+  "origen": "sintetizado por el autor del repo de origen (dedicado CC0)",
+  "pagina": "generated for this library (tools/synthesize.py: numpy + ffmpeg)",
+  "licencia": "CC0 1.0"
+ },
+ {
+  "id": "sweep-long",
+  "fichero": "sweep-long.wav",
+  "tipo": "transition",
+  "dur": 1.307,
+  "golpe": 1.055,
+  "origen": "Kenney, pack casino-audio, fichero card-fan-2.ogg",
+  "pagina": "https://kenney.nl/assets/casino-audio",
+  "licencia": "CC0 1.0"
+ },
+ {
+  "id": "page-turn",
+  "fichero": "page-turn.wav",
+  "tipo": "transition",
+  "dur": 0.769,
+  "golpe": 0.592,
+  "origen": "Kenney, pack rpg-audio, fichero bookFlip1.ogg",
+  "pagina": "https://kenney.nl/assets/rpg-audio",
+  "licencia": "CC0 1.0"
+ },
+ {
+  "id": "slide-1",
+  "fichero": "slide-1.wav",
+  "tipo": "transition",
+  "dur": 0.601,
+  "golpe": 0.158,
+  "origen": "Kenney, pack casino-audio, fichero card-slide-1.ogg",
+  "pagina": "https://kenney.nl/assets/casino-audio",
+  "licencia": "CC0 1.0"
+ },
+ {
+  "id": "impact-soft-1",
+  "fichero": "impact-soft-1.wav",
+  "tipo": "impact",
+  "dur": 0.527,
+  "golpe": 0.006,
+  "origen": "Kenney, pack impact-sounds, fichero impactSoft_heavy_000.ogg",
+  "pagina": "https://kenney.nl/assets/impact-sounds",
+  "licencia": "CC0 1.0"
+ },
+ {
+  "id": "impact-soft-2",
+  "fichero": "impact-soft-2.wav",
+  "tipo": "impact",
+  "dur": 0.569,
+  "golpe": 0.006,
+  "origen": "Kenney, pack impact-sounds, fichero impactSoft_heavy_002.ogg",
+  "pagina": "https://kenney.nl/assets/impact-sounds",
+  "licencia": "CC0 1.0"
+ },
+ {
+  "id": "impact-soft-3",
+  "fichero": "impact-soft-3.wav",
+  "tipo": "impact",
+  "dur": 0.137,
+  "golpe": 0.007,
+  "origen": "Kenney, pack impact-sounds, fichero impactSoft_medium_003.ogg",
+  "pagina": "https://kenney.nl/assets/impact-sounds",
+  "licencia": "CC0 1.0"
+ },
+ {
+  "id": "dry-thud",
+  "fichero": "dry-thud.wav",
+  "tipo": "impact",
+  "dur": 0.18,
+  "golpe": 0.005,
+  "origen": "Kenney, pack impact-sounds, fichero impactSoft_medium_001.ogg",
+  "pagina": "https://kenney.nl/assets/impact-sounds",
+  "licencia": "CC0 1.0"
+ },
+ {
+  "id": "pop-1",
+  "fichero": "pop-1.wav",
+  "tipo": "appear",
+  "dur": 0.188,
+  "golpe": 0.002,
+  "origen": "Kenney, pack interface-sounds, fichero drop_002.ogg",
+  "pagina": "https://kenney.nl/assets/interface-sounds",
+  "licencia": "CC0 1.0"
+ },
+ {
+  "id": "pop-2",
+  "fichero": "pop-2.wav",
+  "tipo": "appear",
+  "dur": 0.1,
+  "golpe": 0.004,
+  "origen": "Kenney, pack interface-sounds, fichero pluck_001.ogg",
+  "pagina": "https://kenney.nl/assets/interface-sounds",
+  "licencia": "CC0 1.0"
+ },
+ {
+  "id": "appear",
+  "fichero": "appear.wav",
+  "tipo": "appear",
+  "dur": 0.258,
+  "golpe": 0.255,
+  "origen": "Kenney, pack interface-sounds, fichero maximize_001.ogg",
+  "pagina": "https://kenney.nl/assets/interface-sounds",
+  "licencia": "CC0 1.0"
+ },
+ {
+  "id": "disappear",
+  "fichero": "disappear.wav",
+  "tipo": "appear",
+  "dur": 0.258,
+  "golpe": 0.001,
+  "origen": "Kenney, pack interface-sounds, fichero minimize_001.ogg",
+  "pagina": "https://kenney.nl/assets/interface-sounds",
+  "licencia": "CC0 1.0"
+ },
+ {
+  "id": "tick-soft",
+  "fichero": "tick-soft.wav",
+  "tipo": "notification",
+  "dur": 0.02,
+  "golpe": 0.002,
+  "origen": "Kenney, pack interface-sounds, fichero tick_002.ogg",
+  "pagina": "https://kenney.nl/assets/interface-sounds",
+  "licencia": "CC0 1.0"
+ }
+]

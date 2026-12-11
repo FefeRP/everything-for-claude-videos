@@ -1,0 +1,20 @@
+{
+  "name": "ecv",
+  "owner": { "name": "FefeRP", "url": "https://github.com/FefeRP" },
+  "metadata": {
+    "description": "ECV - Everything for Claude Videos. Marketplace of Claude Code skills for making whole videos: editing, motion graphics by code (HyperFrames kit included), voice and audio, subtitles, timing to the voice, AI clips, cloning a reference style, render and delivery, and AI review with your own Gemini key. Organised by techniques that combine, not by styles.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ecv",
+      "source": "./plugins/ecv",
+      "description": "ECV - Everything for Claude Videos: say ECV (or /ecv) and a master skill understands the request and picks the techniques: editing, motion graphics (HyperFrames kit, 60 fps, no GPU), voice and mix, subtitles, timing to the voice, AI clips with a budget, cloning a reference style, render and delivery, and review with Gemini (your own key). Skills written in Spanish.",
+      "version": "1.0.0",
+      "author": { "name": "FefeRP", "url": "https://github.com/FefeRP" },
+      "license": "MIT",
+      "category": "productivity",
+      "homepage": "https://github.com/FefeRP/everything-for-claude-videos"
+    }
+  ]
+}

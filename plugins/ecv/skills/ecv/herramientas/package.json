@@ -1,0 +1,15 @@
+{
+  "name": "ecv-herramientas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Herramientas de ECV: video (ffmpeg + ElevenLabs opcional) y ojos (revisión con Gemini, con la clave de cada usuario). Sin dependencias.",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "video": "video/video.mjs",
+    "ojos": "ojos/ojos.mjs"
+  }
+}

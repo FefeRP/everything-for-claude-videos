@@ -1,0 +1,10 @@
+{
+  "name": "ecv",
+  "version": "1.0.0",
+  "description": "ECV - Everything for Claude Videos: Claude Code skills to make whole videos. Master skill: ECV (/ecv) understands the request and combines techniques: editing, motion graphics by code with the included HyperFrames kit (60 fps, no GPU), voice and audio (ElevenLabs with your key, or free local options), subtitles, timing to the voice, AI clips with a budget first, cloning a reference style, render and delivery, and review with Gemini using your own key. Skills written in Spanish.",
+  "author": { "name": "FefeRP", "url": "https://github.com/FefeRP" },
+  "homepage": "https://github.com/FefeRP/everything-for-claude-videos",
+  "repository": "https://github.com/FefeRP/everything-for-claude-videos",
+  "license": "MIT",
+  "keywords": ["video", "video-editing", "motion-graphics", "hyperframes", "gsap", "remotion", "ffmpeg", "subtitles", "voiceover", "elevenlabs", "gemini", "ai-video", "reels", "shorts", "kinetic-typography", "product-video", "html-to-video", "sound-design"]
+}

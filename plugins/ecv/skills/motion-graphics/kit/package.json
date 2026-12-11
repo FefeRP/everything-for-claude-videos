@@ -1,0 +1,22 @@
+{
+  "name": "motion-graphics-kit",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Kit de motion graphics sobre HyperFrames (HTML + CSS + GSAP a vídeo): motor de claves, direcciones de estilo, demos, sonido y verificación.",
+  "devDependencies": {
+    "gsap": "3.15.0",
+    "hyperframes": "0.9.34"
+  },
+  "optionalDependencies": {
+    "msedge-tts": "2.1.1"
+  },
+  "scripts": {
+    "render": "node scripts/mg.mjs render",
+    "stills": "node scripts/mg.mjs stills",
+    "lint": "node scripts/mg.mjs lint",
+    "preview": "node scripts/mg.mjs preview",
+    "sfx": "node scripts/sfx.mjs"
+  }
+}
